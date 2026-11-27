@@ -1,0 +1,6 @@
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Large datasets exceeding GitHub push limits (kept locally only)
+large_data/
